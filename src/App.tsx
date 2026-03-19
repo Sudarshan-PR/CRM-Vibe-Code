@@ -10,6 +10,7 @@ import { AppointmentsListPage } from './features/appointments/AppointmentsListPa
 import { NewAppointmentPage } from './features/appointments/NewAppointmentPage';
 import { AppointmentsCalendarPage } from './features/appointments/AppointmentsCalendarPage';
 import { AppointmentDetailPage } from './features/appointments/AppointmentDetailPage';
+import { NewArtistPage } from './features/artists/NewArtistPage';
 
 export default function App() {
     return (
@@ -21,6 +22,7 @@ export default function App() {
                 <Route path="/clients/new" element={<NewClientPage />} />
                 <Route path="/clients/:id" element={<ClientDetailPage />} />
                 <Route path="/artists" element={<ArtistsListPage />} />
+                <Route path="/artists/new" element={<NewArtistPage />} />
                 <Route path="/appointments" element={<AppointmentsListPage />} />
                 <Route path="/appointments/new" element={<NewAppointmentPage />} />
                 <Route path="/calendar" element={<AppointmentsCalendarPage />} />
