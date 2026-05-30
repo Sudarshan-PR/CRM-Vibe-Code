@@ -6,7 +6,7 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
 export function Sidebar() {
   return (
     <aside className="hidden w-64 shrink-0 border-r border-black/10 bg-white p-4 md:block">
-      <div className="mb-8 px-4 text-lg font-semibold">Booking App</div>
+      <div className="mb-8 px-4 text-lg font-semibold">Tribal Tattoo Booking App</div>
       <nav className="space-y-2">
         <NavLink to="/" className={linkClass}>Dashboard</NavLink>
         <NavLink to="/clients" className={linkClass}>Clients</NavLink>

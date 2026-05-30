@@ -1,15 +1,17 @@
 import { supabase } from '@/lib/supabase';
-import type { Client } from '@/types/models';
+import type { Client, ClientInsert } from '@/types/models';
 import type { ClientFormValues } from '../schemas/client.schema';
 
 export async function createClient(input: ClientFormValues): Promise<Client> {
+    const insertValue: ClientInsert = {
+        name: input.name,
+        phone_number: input.phone_number,
+        email: input.email || null,
+    }
+
     const { data, error } = await supabase
         .from('clients')
-        .insert({
-            name: input.name,
-            phone_number: input.phone_number,
-            email: input.email || null,
-        })
+        .insert(insertValue)
         .select('*')
         .single();
 
